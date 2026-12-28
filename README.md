@@ -72,7 +72,7 @@ Generate downloadable Digital Heritage Passports to organise and document artwor
 
 Discover artistic styles, uncover hidden symbolism, explore cultural heritage and experience the possibilities of artificial intelligence.
 
-### 🎨 [LAUNCH ARTRESTORER AI]([(https://saapppy-djqc39zrm588q6dcdhdtci.streamlit.app/)]
+### 🎨 [LAUNCH ARTRESTORER AI](https://saapppy-djqc39zrm588q6dcdhdtci.streamlit.app/)
 
 *One platform. Endless artistic discoveries.*
 
